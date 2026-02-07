@@ -1,0 +1,6 @@
+{
+  "name": "Cloudron Deploy",
+  "description": "Build Docker Image und Deploy auf Cloudron. Benötigt Org-Secrets für Docker Registry und Cloudron API.",
+  "iconName": "rocket",
+  "categories": ["deployment"]
+}

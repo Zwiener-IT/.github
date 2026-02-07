@@ -1,0 +1,53 @@
+name: Feature Request
+description: Eine neue Funktion oder Verbesserung vorschlagen
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: project
+    attributes:
+      label: Betroffenes Projekt
+      options:
+        - AILeads
+        - AIGuard
+        - Website (zwiener.it)
+        - Übergreifend
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Beschreibung des Features
+      description: Was soll die neue Funktion tun?
+      placeholder: Beschreiben Sie die gewünschte Funktionalität.
+    validations:
+      required: true
+
+  - type: textarea
+    id: motivation
+    attributes:
+      label: Motivation / Use Case
+      description: Warum wird dieses Feature gebraucht? Welches Problem löst es?
+      placeholder: |
+        Als [Rolle] möchte ich [Funktion], damit [Nutzen].
+    validations:
+      required: true
+
+  - type: textarea
+    id: implementation
+    attributes:
+      label: Mögliche Umsetzung
+      description: Falls Sie Ideen zur technischen Umsetzung haben.
+      placeholder: Optional -- technische Hinweise oder Vorschläge.
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternativen
+      description: Gibt es Workarounds oder alternative Lösungen, die Sie in Betracht gezogen haben?
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Zusätzliche Informationen
+      description: Weitere Kontext-Informationen, Mockups, etc.

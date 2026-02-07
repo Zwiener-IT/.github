@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Direkter Kontakt
+    url: mailto:joerg@zwiener.it
+    about: Bei dringenden Anliegen direkt per E-Mail kontaktieren.
+  - name: Website
+    url: https://www.zwiener.it
+    about: Mehr über Zwiener IT erfahren und Erstgespräch buchen.

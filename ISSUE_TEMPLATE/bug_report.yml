@@ -1,0 +1,72 @@
+name: Bug Report
+description: Einen Fehler melden
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: project
+    attributes:
+      label: Betroffenes Projekt
+      options:
+        - AILeads
+        - AIGuard
+        - Website (zwiener.it)
+        - Sonstiges
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Beschreibung des Problems
+      description: Was ist passiert?
+      placeholder: Beschreiben Sie den Fehler so genau wie möglich.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Schritte zur Reproduktion
+      description: Wie kann der Fehler nachgestellt werden?
+      placeholder: |
+        1. Gehe zu ...
+        2. Klicke auf ...
+        3. Scrolle zu ...
+        4. Fehler tritt auf
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Erwartetes Verhalten
+      description: Was hätte stattdessen passieren sollen?
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Tatsächliches Verhalten
+      description: Was ist stattdessen passiert?
+    validations:
+      required: true
+
+  - type: input
+    id: browser
+    attributes:
+      label: Browser / Environment
+      description: z.B. Chrome 120, Firefox 121, Safari 17
+      placeholder: Chrome 120 auf macOS 15
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots
+      description: Falls vorhanden, Screenshots hier einfügen (Drag & Drop).
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Zusätzliche Informationen
+      description: Weitere Kontext-Informationen, Logs, etc.
