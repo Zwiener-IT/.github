@@ -7,8 +7,9 @@ body:
     attributes:
       label: Betroffenes Projekt
       options:
-        - AILeads
         - AIGuard
+        - AILeads
+        - QuexiVerse
         - Website (zwiener.it)
         - Übergreifend
     validations:
